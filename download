@@ -1,0 +1,12 @@
+.idea/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+*.csv
+*.log
+exports/
+pending/
+.DS_Store
+Thumbs.db
